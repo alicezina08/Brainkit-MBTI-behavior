@@ -8,6 +8,8 @@ flowchart LR
     C --> D[Life Sim]
     D --> E[Faction Dynamics]
 ```
+
+
 ```text
 +-----------------------------------+
 
@@ -20,6 +22,20 @@ flowchart LR
 |         BrainKit Core (C++17)     |
 |  Perception -> Memory -> Factions |
 +-----------------------------------+
+```
+```mermaid
+flowchart TD
+    JSON[creature_profile.json] --> Core
+
+    subgraph Core [BrainKit C++17 Portable Core]
+        direction LR
+        A[Brain & Allometry] --> B[Perception]
+        B --> C[Memory Ledger]
+        C --> D[Life & Faction Sim]
+    end
+
+    Core <--> Adapter[Thin Game Adapter / UE4SS]
+    Adapter <--> Game((Game World))
 ```
 
 
