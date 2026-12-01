@@ -1,5 +1,30 @@
 # BrainKit — Public-Safe Version
 
+
+```mermaid
+flowchart LR
+    A[Brain & Allometry] --> B[Perception]
+    B --> C[Memory & Relationships]
+    C --> D[Life Sim]
+    D --> E[Faction Dynamics]
+```
+```text
++-----------------------------------+
+
+|      Game Engine (Unreal/UE4SS)   |
+|         [Thin Adapter]            |
++-----------------+-----------------+
+                  | JSON / Interfaces
++-----------------v-----------------+
+
+|         BrainKit Core (C++17)     |
+|  Perception -> Memory -> Factions |
++-----------------------------------+
+```
+
+
+
+
 This is the public-safe version of BrainKit, Alice's universal
 creature-brain system. It shares the engine, the method, and the
 public-domain data. The full Atlas — with complete brain profiles for
